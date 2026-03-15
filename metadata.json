@@ -1,0 +1,6 @@
+
+{
+  "name": "WanderSync - Unified Travel & Tourism Platform",
+  "description": "A comprehensive travel platform for foreigners, families, and budget travelers to book transport, accommodation, and plan AI-powered itineraries in one place.",
+  "requestFramePermissions": ["geolocation"]
+}
